@@ -1,0 +1,89 @@
+{
+  "note": "Daily post queue for @groundvork. The daily 5:45 PM task sends each approved entry for today to the owner's phone. The weekly Thursday task adds next week's entries (approved:false until the owner approves).",
+  "posts": [
+    {
+      "date": "2026-12-05",
+      "time": "18:00",
+      "title": "Myth vs fact",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day2-myth-vs-fact.png",
+      "caption": "We hear this one every single week.\n\n10,000 followers who'll never buy from you are worth less than 200 who might. What actually moves sales: the right audience, an offer people get in 3 seconds, and someone who follows up.\n\nSend this to the friend who's still buying followers.\n\n#groundvork #marketingmyths #smallbusinesskerala #instagramforbusiness",
+      "songs": [
+        "Punchiri – Eechuu, Suhas, Chris Wayne",
+        "Kalyani (Remix) – with Shreya Ghoshal"
+      ],
+      "approved": true,
+      "sent": false
+    },
+    {
+      "date": "2026-12-06",
+      "time": "18:00",
+      "title": "Brand refresh checklist",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day3-brand-refresh.png",
+      "caption": "Be honest, how many did you tick?\n\nIf it's 3 or more, your brand is probably costing you customers without you noticing. Save this, and DM us \"BRAND\" if you want a second opinion. It's free.\n\n#groundvork #branding #rebrand #keralabusiness",
+      "songs": [
+        "Kalyani (Remix) – with Shreya Ghoshal",
+        "Asalayavale (Khalifa)"
+      ],
+      "approved": true,
+      "sent": false
+    },
+    {
+      "date": "2026-12-07",
+      "time": "18:00",
+      "title": "2.4 lakh new businesses",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day4-kerala-msmes.png",
+      "caption": "Kerala added more than 2.4 lakh new MSMEs in two years (Kerala Kaumudi, June 2026). That's great for the state, and it also means your customer now has a lot more options.\n\nSo when someone searches for what you sell, do they find you or the shop next door?\n\nDrop your industry below and we'll reply with one thing you can fix this week.\n\n#groundvork #keralamsme #keralastartups #entrepreneurkerala",
+      "songs": [
+        "Amsham – Aksomaniac",
+        "Punchiri – Eechuu, Suhas, Chris Wayne"
+      ],
+      "approved": true,
+      "sent": false
+    },
+    {
+      "date": "2026-12-08",
+      "time": "18:00",
+      "title": "Leads dying in WhatsApp",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day5-whatsapp-leads.png",
+      "caption": "\"Price?\" \"Available?\" \"Hello??\" … and then nothing.\n\nThe fix is boring but it works: one simple lead board. New, follow up, quoted, won. No more lost chats.\n\nDM \"CRM\" and we'll show you what it looks like.\n\n#groundvork #whatsappbusiness #salesprocess #smallbusinesstips",
+      "songs": [
+        "Delulu Delulu (Athi Bheekara Kaamukan)",
+        "Punchiri – Eechuu, Suhas, Chris Wayne"
+      ],
+      "approved": true,
+      "sent": false
+    },
+    {
+      "date": "2026-12-09",
+      "time": "18:00",
+      "title": "512 views, 0 visits",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day6-meta-ads-check.png",
+      "caption": "We ran into this on one of our own campaigns. Meta showed hundreds of landing page views. The website showed almost nothing.\n\nBefore you blame Meta, check these 3 things. Save it for your next campaign.\n\n#groundvork #metaads #facebookads #performancemarketing",
+      "songs": [
+        "Amsham – Aksomaniac",
+        "Kalyani (Remix) – with Shreya Ghoshal"
+      ],
+      "approved": true,
+      "sent": false
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:00",
+      "title": "Your biggest marketing headache",
+      "type": "post",
+      "media": "https://raw.githubusercontent.com/aromalashokan/groundvork-media/main/2026-12/day7-marketing-headache.png",
+      "caption": "A, B, C or D? Comment below. We read and reply to every one of them, no bots.\n\n#groundvork #businessowners #marketinghelp #keralabusiness",
+      "songs": [
+        "Delulu Delulu (Athi Bheekara Kaamukan)",
+        "Kalyani (Remix) – with Shreya Ghoshal"
+      ],
+      "approved": true,
+      "sent": false
+    }
+  ]
+}
