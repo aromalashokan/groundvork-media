@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<script src="node_modules/roughjs/bundled/rough.js"></script>
+<style>
+@font-face{font-family:Arch;font-weight:900;src:url(node_modules/@fontsource/archivo/files/archivo-latin-900-normal.woff2)}
+@font-face{font-family:Arch;font-weight:600;src:url(node_modules/@fontsource/archivo/files/archivo-latin-600-normal.woff2)}
+@font-face{font-family:Arch;font-weight:500;src:url(node_modules/@fontsource/archivo/files/archivo-latin-500-normal.woff2)}
+@font-face{font-family:Hand;font-weight:700;src:url(node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:400;src:url(node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:700;src:url(node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+:root{--or:#E8542A;--mu:#F5B82E;--te:#13756F;--na:#1D2B53;--pk:#F7A8B8;--mi:#BFE3D0;--sk:#9CC9F2;--ink:#141210;--cr:#FBF5EA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#777;font-family:Arch}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--ink);isolation:isolate}
+.p:after{content:"";position:absolute;inset:0;background:url(grain.png);mix-blend-mode:multiply;opacity:.9;z-index:20;pointer-events:none}
+.p svg{position:absolute;inset:0;width:1080px;height:1350px;pointer-events:none}
+.p svg.ul{z-index:1}.p svg.ov{z-index:6}
+.a{position:absolute;z-index:3}
+.h{font-weight:900;letter-spacing:-.035em;line-height:.98}
+.hand{font-family:Hand;font-weight:700;line-height:1}
+.kal{font-family:Kalam}
+.sticker{position:absolute;z-index:8;background:var(--cr);padding:14px 22px;box-shadow:0 8px 16px rgba(0,0,0,.18)}
+.sticker img{height:46px;display:block}
+.tape{position:absolute;width:120px;height:36px;background:rgba(255,250,235,.6);box-shadow:0 1px 2px rgba(0,0,0,.1);z-index:9}
+.note{position:absolute;z-index:4;box-shadow:0 10px 18px rgba(0,0,0,.16),0 2px 3px rgba(0,0,0,.1);font-family:Kalam;font-size:40px;padding:30px 28px;color:#221d18}
+.handle{position:absolute;z-index:3;font-weight:600;font-size:26px}
+</style></head><body>
+
+<!-- 1 INTRO : orange -->
+<div class="p" id="p1" style="background:var(--or)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a hand" style="top:96px;left:80px;font-size:62px;color:var(--cr);transform:rotate(-3deg)">hi Kerala, we're new here!</div>
+  <div class="a h" style="top:190px;left:72px;font-size:136px;width:950px;color:var(--cr)">We build the <span id="p1g" style="color:var(--ink)">ground</span> your business grows on.</div>
+  <div class="a" style="top:790px;left:80px;font-size:34px;font-weight:600;width:420px;line-height:1.35;color:var(--cr)">One team for your brand, ads, CRM, website and video.</div>
+  <div class="sticker" style="left:70px;top:1180px;transform:rotate(-3deg)"><img src="logo.png"></div><div class="tape" style="left:150px;top:1166px;transform:rotate(-12deg)"></div>
+</div>
+
+<!-- 2 MYTH : mustard -->
+<div class="p" id="p2" style="background:var(--mu)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a" style="top:110px;left:80px;font-size:28px;font-weight:600;letter-spacing:.2em;color:var(--na)">THINGS WE HEAR EVERY WEEK</div>
+  <div class="a h" id="p2m" style="top:175px;left:72px;font-size:124px;width:900px;color:var(--na)">"More followers = more sales."</div>
+  <div class="a hand" style="top:290px;left:770px;font-size:130px;color:var(--or);transform:rotate(-10deg)">nope.</div>
+  <div class="a h" style="top:680px;left:72px;font-size:76px;width:930px;line-height:1.1">Sales come from the <span id="p2r">right followers</span>, a clear offer, and someone who actually <span id="p2u">follows up</span>.</div>
+  <div class="a hand" style="top:1110px;left:470px;font-size:50px;transform:rotate(-3deg);color:var(--na)">(10K wrong followers = 0 sales)</div>
+  <div class="sticker" style="left:70px;top:1190px;transform:rotate(2deg)"><img src="logo.png"></div><div class="tape" style="left:250px;top:1176px;transform:rotate(8deg)"></div>
+</div>
+
+<!-- 3 REFRESH : teal -->
+<div class="p" id="p3" style="background:var(--te)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a h" style="top:110px;left:72px;font-size:108px;width:940px;color:var(--cr)">Does your brand need a <span id="p3r" style="color:var(--mu)">refresh?</span></div>
+  <div class="a" id="card" style="top:430px;left:70px;width:940px;height:640px;z-index:2"></div>
+  <div class="a" style="top:480px;left:130px;font-size:30px;font-weight:600;color:var(--te)">Tick the ones that sound like you:</div>
+  <div class="a kal" id="c1" style="top:550px;left:220px;font-size:44px">Logo looks different everywhere</div>
+  <div class="a kal" id="c2" style="top:650px;left:220px;font-size:44px">Customers confuse you with competitors</div>
+  <div class="a kal" id="c3" style="top:750px;left:220px;font-size:44px">Website looks older than the business</div>
+  <div class="a kal" id="c4" style="top:850px;left:220px;font-size:44px">Can't explain why you're different</div>
+  <div class="a kal" id="c5" style="top:950px;left:220px;font-size:44px">Prices went up. The look didn't.</div>
+  <div class="a hand" style="top:1110px;left:520px;font-size:66px;color:var(--mu);transform:rotate(-4deg)">3 or more? let's talk.</div>
+  <div class="sticker" style="left:70px;top:1190px;transform:rotate(-2deg)"><img src="logo.png"></div><div class="tape" style="left:110px;top:1176px;transform:rotate(-6deg)"></div>
+</div>
+
+<!-- 4 STAT : navy -->
+<div class="p" id="p4" style="background:var(--na)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a h" style="top:100px;left:64px;font-size:260px;letter-spacing:-.05em;color:var(--mu)">2.4 lakh</div>
+  <div class="a" style="top:390px;left:80px;font-size:48px;font-weight:600;width:900px;line-height:1.2;color:var(--cr)">new businesses started in Kerala in just <span id="p4t">two years</span>.</div>
+  <div class="a hand" style="top:1035px;left:610px;font-size:62px;color:var(--pk);transform:rotate(-5deg);width:420px">this one's you. can customers find you?</div>
+  <div class="a" style="top:1290px;left:80px;font-size:20px;color:var(--cr);opacity:.6">Source: Kerala Kaumudi, June 2026 (new MSMEs)</div>
+  <div class="sticker" style="left:70px;top:1170px;transform:rotate(-3deg)"><img src="logo.png"></div><div class="tape" style="left:200px;top:1156px;transform:rotate(-10deg)"></div>
+</div>
+
+<!-- 5 WHATSAPP : pink -->
+<div class="p" id="p5" style="background:var(--pk)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a h" style="top:100px;left:72px;font-size:96px;width:950px">How many leads died in your <span id="p5w">WhatsApp</span> this week?</div>
+  <div class="note" style="top:540px;left:80px;transform:rotate(-5deg);width:280px;background:#FFE680">"price for 50 units?"<div style="font-size:24px;opacity:.6;margin-top:8px">Mon · no reply</div></div>
+  <div class="tape" style="top:528px;left:150px;transform:rotate(-8deg)"></div>
+  <div class="note" style="top:590px;left:395px;transform:rotate(3deg);width:270px;background:var(--mi)">"still available?"<div style="font-size:24px;opacity:.6;margin-top:8px">Tue · no reply</div></div>
+  <div class="tape" style="top:575px;left:470px;transform:rotate(5deg)"></div>
+  <div class="note" style="top:545px;left:705px;transform:rotate(-2deg);width:250px;background:var(--sk)">"hello??"<div style="font-size:24px;opacity:.6;margin-top:8px">Wed · gone</div></div>
+  <div class="tape" style="top:530px;left:770px;transform:rotate(-3deg)"></div>
+  <div class="a hand" style="top:900px;left:90px;font-size:68px;color:var(--na);transform:rotate(-2deg)">the fix: one simple lead board</div>
+  <div class="a kal" id="k1" style="top:1035px;left:112px;font-size:38px;font-weight:700">new</div>
+  <div class="a kal" id="k2" style="top:1035px;left:335px;font-size:38px;font-weight:700">follow up</div>
+  <div class="a kal" id="k3" style="top:1035px;left:610px;font-size:38px;font-weight:700">quoted</div>
+  <div class="a kal" id="k4" style="top:1035px;left:860px;font-size:38px;font-weight:700;color:var(--cr)">won!</div>
+  <div class="a" style="top:1210px;left:420px;font-size:32px;font-weight:600">DM us "CRM" and we'll show you.</div>
+  <div class="sticker" style="left:70px;top:1190px;transform:rotate(-3deg)"><img src="logo.png" style="height:40px"></div><div class="tape" style="left:110px;top:1176px;transform:rotate(-8deg)"></div>
+</div>
+
+<!-- 6 META : ink -->
+<div class="p" id="p6" style="background:#1A1714;color:var(--cr)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a" style="top:120px;left:110px;font-size:30px;font-weight:600;color:var(--sk)">Ads Manager says</div>
+  <div class="a h" style="top:165px;left:104px;font-size:200px;color:var(--mu)">512</div>
+  <div class="a" style="top:385px;left:110px;font-size:28px;opacity:.8">landing page views</div>
+  <div class="a" style="top:120px;left:640px;font-size:30px;font-weight:600;color:var(--sk)">Your website says</div>
+  <div class="a h" style="top:165px;left:634px;font-size:200px;color:var(--or)">0</div>
+  <div class="a" style="top:385px;left:640px;font-size:28px;opacity:.8">visits</div>
+  <div class="a hand" style="top:200px;left:790px;font-size:110px;color:var(--pk);transform:rotate(10deg)">??</div>
+  <div class="a h" style="top:520px;left:72px;font-size:80px;width:930px">Check these 3 before you blame <span id="p6m" style="color:var(--sk)">Meta</span>.</div>
+  <div class="a kal" id="m1" style="top:790px;left:180px;font-size:44px;width:830px">Ad's website link still points to the old site</div>
+  <div class="a kal" id="m2" style="top:920px;left:180px;font-size:44px;width:830px">New site has no pixel or analytics</div>
+  <div class="a kal" id="m3" style="top:1050px;left:180px;font-size:44px;width:830px">A redirect is sending people elsewhere</div>
+  <div class="sticker" style="left:70px;top:1190px;transform:rotate(2deg)"><img src="logo.png"></div><div class="tape" style="left:260px;top:1176px;transform:rotate(9deg)"></div>
+  <div class="handle" style="right:72px;bottom:80px;color:var(--cr);opacity:.7">save this for your next campaign</div>
+</div>
+
+<!-- 7 POLL : cream with colour blobs -->
+<div class="p" id="p7" style="background:var(--cr)"><svg class="ul"></svg><svg class="ov"></svg>
+  <div class="a h" style="top:110px;left:72px;font-size:96px;width:940px">Be honest. What's your biggest marketing <span id="p7h">headache</span>?</div>
+  <div class="a" id="b1" style="top:560px;left:80px;width:440px;height:260px;padding:30px 40px"><div class="hand" style="font-size:88px;color:var(--cr)">A</div><div class="kal" style="font-size:38px;line-height:1.15;font-weight:700;color:var(--cr);margin-top:-6px">not enough leads</div></div>
+  <div class="a" id="b2" style="top:580px;left:560px;width:440px;height:260px;padding:30px 40px"><div class="hand" style="font-size:88px;color:var(--na)">B</div><div class="kal" style="font-size:38px;line-height:1.15;font-weight:700;color:var(--na);margin-top:-6px">leads, but no sales</div></div>
+  <div class="a" id="b3" style="top:850px;left:90px;width:440px;height:260px;padding:30px 40px"><div class="hand" style="font-size:88px;color:var(--cr)">C</div><div class="kal" style="font-size:38px;line-height:1.15;font-weight:700;color:var(--cr);margin-top:-6px">no time for social media</div></div>
+  <div class="a" id="b4" style="top:865px;left:570px;width:430px;height:260px;padding:30px 40px"><div class="hand" style="font-size:88px;color:var(--ink)">D</div><div class="kal" style="font-size:38px;line-height:1.15;font-weight:700;color:var(--ink);margin-top:-6px">ads that burn money</div></div>
+  <div class="a hand" style="top:1170px;left:500px;font-size:56px;color:var(--or);transform:rotate(-3deg)">comment your letter, we reply to all</div>
+  <div class="sticker" style="left:70px;top:1190px;transform:rotate(-3deg)"><img src="logo.png"></div><div class="tape" style="left:110px;top:1176px;transform:rotate(-8deg)"></div>
+</div>
+
+<script>
+const C={or:'#E8542A',mu:'#F5B82E',te:'#13756F',na:'#1D2B53',pk:'#F7A8B8',mi:'#BFE3D0',sk:'#9CC9F2',ink:'#141210',cr:'#FBF5EA'};
+const S=(pid,k)=>document.querySelector('#'+pid+' svg.'+k);
+function bb(pid,eid){const p=document.getElementById(pid).getBoundingClientRect(),e=document.getElementById(eid).getBoundingClientRect();return {x:e.left-p.left,y:e.top-p.top,w:e.width,h:e.height}}
+const add=(s,n)=>s.appendChild(n);
+function hl(pid,eid,col,o={}){const b=bb(pid,eid),s=S(pid,'ul'),rc=rough.svg(s);add(s,rc.polygon([[b.x-14,b.y+b.h*(o.t||.28)],[b.x+b.w+16,b.y+b.h*(o.t||.28)-8],[b.x+b.w+10,b.y+b.h*.95],[b.x-8,b.y+b.h*.98+4]],{fill:col,fillStyle:'solid',stroke:'none',roughness:2.2,seed:o.seed||4}))}
+function ell(pid,eid,col,o={}){const b=bb(pid,eid),s=S(pid,'ov'),rc=rough.svg(s);add(s,rc.ellipse(b.x+b.w/2,b.y+b.h/2+(o.dy||6),b.w+(o.px||60),b.h+(o.py||36),{stroke:col,strokeWidth:o.sw||6,roughness:1.6,bowing:2,seed:o.seed||3}))}
+function und(pid,eid,col,o={}){const b=bb(pid,eid),s=S(pid,'ov'),rc=rough.svg(s);const y=b.y+b.h+(o.dy||-4);add(s,rc.curve([[b.x-6,y+4],[b.x+b.w*.5,y-5],[b.x+b.w+10,y+2]],{stroke:col,strokeWidth:o.sw||8,roughness:1.2,seed:o.seed||5}));if(o.double)add(s,rc.curve([[b.x+20,y+20],[b.x+b.w*.6,y+12],[b.x+b.w-10,y+20]],{stroke:col,strokeWidth:(o.sw||8)-2,roughness:1.4,seed:9}))}
+function arrow(pid,pts,col,o={}){const s=S(pid,'ov'),rc=rough.svg(s),sw=o.sw||6;add(s,rc.curve(pts,{stroke:col,strokeWidth:sw,roughness:1,seed:o.seed||7}));const [x2,y2]=pts.at(-1),[x1,y1]=pts.at(-2);const a=Math.atan2(y2-y1,x2-x1),L=o.head||34;[a+2.6,a-2.6].forEach((t,i)=>add(s,rc.line(x2,y2,x2+L*Math.cos(t),y2+L*Math.sin(t),{stroke:col,strokeWidth:sw,roughness:1,seed:11+i})))}
+function txt(s,x,y,str,col,size,font='Kalam',w='700'){const t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('font-family',font);t.setAttribute('font-weight',w);t.setAttribute('font-size',size);t.setAttribute('fill',col);t.textContent=str;add(s,t)}
+function brick(s,x,y,w,h,fill,seed,label,lc){const rc=rough.svg(s);add(s,rc.rectangle(x,y,w,h,{fill,fillStyle:'solid',stroke:C.ink,strokeWidth:3.5,roughness:1.3,seed}));add(s,rc.rectangle(x+4,y+4,w-8,h-8,{fill:'rgba(0,0,0,.18)',fillStyle:'hachure',hachureGap:11,hachureAngle:-40,fillWeight:1.3,stroke:'none',roughness:1.5,seed:seed+50}));if(label)txt(s,x+w/2,y+h/2+12,label,lc||C.ink,32)}
+function blob(pid,eid,col,seed){const b=bb(pid,eid),s=S(pid,'ul'),rc=rough.svg(s);const j=(v)=>v+(Math.sin(seed*v)*12);add(s,rc.polygon([[b.x,b.y+10],[b.x+b.w-6,b.y],[b.x+b.w+8,b.y+b.h-12],[b.x+12,b.y+b.h+6]],{fill:col,fillStyle:'solid',stroke:C.ink,strokeWidth:3.5,roughness:1.4,seed}))}
+
+function draw(){
+ // 1 orange
+ hl('p1','p1g',C.mu,{seed:2,t:.22}); ell('p1','p1g',C.ink,{seed:5,px:80,py:50});
+ {const s=S('p1','ov'),W=170,H=76;
+  [[540,1030,'brand',C.mu],[715,1030,'ads',C.cr],[890,1030,'CRM',C.te,C.cr]].forEach(([x,y,l,f,lc],i)=>brick(s,x-10,y,W,H,f,20+i,l,lc));
+  [[612,950,'website',C.pk],[790,950,'video',C.sk]].forEach(([x,y,l,f],i)=>brick(s,x,y,W+8,H,f,30+i,l));
+  brick(s,708,870,W,H,C.na,40,'sales',C.cr);
+  arrow('p1',[[985,860],[990,760],[996,640]],C.cr,{seed:8});
+  txt(s,880,600,'growth',C.cr,48,'Hand');}
+ // 2 mustard
+ {const b=bb('p2','p2m'),s=S('p2','ov'),rc=rough.svg(s),lh=b.h/3,ws=[.66,.62,.66];for(let i=0;i<3;i++){const y=b.y+lh*(i+.55);add(s,rc.line(b.x-12,y+6,b.x+b.w*ws[i]+14,y-8,{stroke:C.or,strokeWidth:10,roughness:1.8,seed:3+i}))}}
+ arrow('p2',[[820,455],[770,495],[705,515]],C.or,{seed:4});
+ hl('p2','p2r',C.cr,{seed:6,t:.18}); und('p2','p2u',C.or,{double:true,seed:7});
+ // 3 teal
+ {const b=bb('p3','card'),s=S('p3','ul'),rc=rough.svg(s);add(s,rc.polygon([[b.x,b.y+12],[b.x+b.w,b.y],[b.x+b.w-6,b.y+b.h],[b.x+8,b.y+b.h-10]],{fill:C.cr,fillStyle:'solid',stroke:'none',roughness:1,seed:2}))}
+ und('p3','p3r',C.mu,{sw:9,seed:5});
+ ['c1','c2','c3','c4','c5'].forEach((id,i)=>{const b=bb('p3',id),s=S('p3','ov'),rc=rough.svg(s),x=b.x-86,y=b.y+b.h/2-26,t=[1,0,1,1,0][i];add(s,rc.rectangle(x,y,52,52,{stroke:C.ink,strokeWidth:3.5,roughness:1.5,seed:10+i}));if(t)add(s,rc.linearPath([[x+8,y+26],[x+24,y+46],[x+66,y-14]],{stroke:C.or,strokeWidth:8,roughness:1.3,seed:20+i}))});
+ // 4 navy
+ {const s=S('p4','ov');let k=0;const cols=['#34477A','#3D5289','#2F4170'];for(let r=0;r<6;r++)for(let c=0;c<9;c++){const x=80+c*102+(r%2?40:0),y=520+r*78;if(x>980)continue;k++;const me=(r==5&&c==4);const rc=rough.svg(s);add(s,rc.rectangle(x,y,88,50,{fill:me?C.or:cols[k%3],fillStyle:'solid',stroke:me?C.mu:'#5F74A8',strokeWidth:me?4:2.5,roughness:1.3,seed:100+k}))}
+  arrow('p4',[[680,1035],[600,985],[562,962]],C.pk,{seed:21});}
+ und('p4','p4t',C.or,{sw:7,seed:3});
+ // 5 pink
+ hl('p5','p5w',C.mi,{seed:3,t:.25});
+ {const s=S('p5','ov'),rc=rough.svg(s);[[85,540,370,830],[400,595,665,880],[710,550,960,820]].forEach(([x1,y1,x2,y2],i)=>add(s,rc.line(x1,y1+40,x2,y2-30,{stroke:C.or,strokeWidth:7,roughness:1.8,seed:60+i})));
+  const fills=[C.cr,C.mu,C.sk,C.te];['k1','k2','k3','k4'].forEach((id,i)=>{const b=bb('p5',id),u=rough.svg(S('p5','ul'));add(S('p5','ul'),u.rectangle(b.x-24,b.y-14,b.w+48,b.h+28,{stroke:C.ink,strokeWidth:3.5,roughness:1.4,seed:70+i,fill:fills[i],fillStyle:'solid'}))});
+  [[250,1065,312],[555,1065,585],[775,1065,830]].forEach(([a,y,b2],i)=>arrow('p5',[[a,y],[(a+b2)/2,y+1],[b2,y]],C.na,{sw:4,head:16,seed:81+i}));}
+ // 6 ink
+ {const s=S('p6','ov'),rc=rough.svg(s);add(s,rc.line(565,130,560,430,{stroke:'rgba(251,245,234,.35)',strokeWidth:3,roughness:2,seed:5}))}
+ und('p6','p6m',C.sk,{seed:4});
+ [['m1','1',C.mu],['m2','2',C.pk],['m3','3',C.sk]].forEach(([id,n,c],i)=>{const b=bb('p6',id),s=S('p6','ov'),rc=rough.svg(s),cx=b.x-66,cy=b.y+b.h/2;add(s,rc.circle(cx,cy,74,{fill:c,fillStyle:'solid',stroke:c,strokeWidth:3,roughness:1.6,seed:30+i}));txt(s,cx,cy+17,n,C.ink,52,'Hand')});
+ // 7 poll
+ hl('p7','p7h',C.mu,{seed:3,t:.3});
+ blob('p7','b1',C.or,11);blob('p7','b2',C.sk,12);blob('p7','b3',C.te,13);blob('p7','b4',C.pk,14);
+ arrow('p7',[[470,1200],[420,1170],[380,1125]],C.or,{seed:31});
+}
+document.fonts.ready.then(()=>{draw();document.body.dataset.ready=1});
+</script></body></html>
