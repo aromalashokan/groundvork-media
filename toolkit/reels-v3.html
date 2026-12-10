@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Groundvork Reels v3: 1080x1920, deterministic animation via window.render(t). Use ?r=a or ?r=b. Export with reel3.py -->
+<style>
+@font-face{font-family:Fr;font-style:normal;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2) format("woff2")}
+@font-face{font-family:Fr;font-style:italic;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2) format("woff2")}
+@font-face{font-family:PJ;font-weight:500;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:PJ;font-weight:600;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-600-normal.woff2)}
+@font-face{font-family:PJ;font-weight:700;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2)}
+:root{--or:#E0532A;--mu:#F5B82E;--te:#13756F;--na:#1D2B53;--pk:#F7A8B8;--mi:#BFE3D0;--sk:#9CC9F2;--ink:#1A1714;--cr:#F3EEE6;--paper:#FBF7F0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;font-family:PJ}
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden}
+#stage:after{content:"";position:absolute;inset:0;background:url(grain.png) 0 0/1080px 1350px repeat;mix-blend-mode:multiply;opacity:.35;z-index:50;pointer-events:none}
+.scene{position:absolute;inset:0;padding:0 80px;display:flex;flex-direction:column;justify-content:center}
+.h{font-family:Fr;font-weight:560;font-variation-settings:"opsz" 144,"SOFT" 30;letter-spacing:-.025em;line-height:1}
+.it{font-family:Fr;font-style:italic;font-weight:500;font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1}
+.kick{font-weight:600;font-size:26px;letter-spacing:.24em;text-transform:uppercase}
+.pill{border-radius:99px;padding:26px 40px;font-weight:700;font-size:34px;display:inline-block}
+.logo{position:absolute;top:150px;left:80px;height:44px;z-index:5}
+.phone{width:800px;min-height:300px;background:var(--paper);border-radius:56px;margin:70px auto 0;padding:56px 44px;box-shadow:0 40px 80px -20px rgba(0,0,0,.5);color:var(--ink)}
+.search{border:2px solid #ddd5c8;border-radius:99px;padding:26px 34px;font-size:38px;font-weight:500;display:flex;gap:18px;align-items:center}
+.res{border-radius:28px;padding:34px 36px;margin-top:30px}
+.q{border-radius:36px;padding:64px 60px}
+</style></head><body>
+<div id="stage"></div>
+
+<template id="a">
+  <div class="scene" data-a="0" data-b="3.4" style="background:var(--na);color:var(--cr)">
+    <div class="el kick" data-d=".1" style="color:var(--mu)">Tonight, in your town</div>
+    <div class="el h" data-d=".3" style="font-size:250px;margin-top:40px">9:41<span class="it" style="font-size:150px;color:var(--mu)"> pm</span></div>
+    <div class="el h" data-d="1.1" style="font-size:96px;margin-top:50px">Your shop<br>is <span class="it" style="color:var(--pk)">closed.</span></div>
+  </div>
+  <div class="scene" data-a="3.4" data-b="10.2" style="background:var(--na);color:var(--cr);justify-content:flex-start;padding-top:300px">
+    <div class="el h" data-d=".1" style="font-size:84px">Your customer is<br><span class="it" style="color:var(--mu)">just getting started.</span></div>
+    <div class="el phone" data-d=".5">
+      <div class="search"><span style="font-size:34px">⌕</span><span class="type" data-text="cake shop near me" data-t0="1.1" data-t1="2.6"></span><span class="caret" style="width:3px;height:40px;background:var(--or)"></span></div>
+      <div class="el res" data-d="3.6" style="background:#ebe5db;opacity:.5">
+        <div style="font-size:24px;font-weight:700;letter-spacing:.16em;opacity:.7">SHOP A</div>
+        <div class="h" style="font-size:52px;margin-top:10px">Closed</div>
+        <div style="font-size:28px;margin-top:10px;opacity:.75">No website · No photos</div>
+      </div>
+      <div class="el res" data-d="4.3" style="background:var(--mu)">
+        <div style="font-size:24px;font-weight:700;letter-spacing:.16em;opacity:.75">SHOP B</div>
+        <div class="h" style="font-size:52px;margin-top:10px">Open <span class="it">online</span></div>
+        <div style="font-size:28px;margin-top:10px">Menu · Prices · Order on WhatsApp →</div>
+      </div>
+    </div>
+  </div>
+  <div class="scene" data-a="10.2" data-b="14" style="background:var(--or);color:var(--cr)">
+    <div class="el h" data-d=".1" style="font-size:130px">Be open<br>when they're<br><span class="it" style="color:var(--ink)">looking.</span></div>
+    <div class="el" data-d=".9" style="font-size:38px;font-weight:500;margin-top:50px;line-height:1.4">A website that sells while you sleep.</div>
+    <div class="el" data-d="1.4" style="margin-top:60px"><span class="pill" style="background:var(--ink);color:var(--cr)">DM <span style="color:var(--mu)">“WEBSITE”</span></span></div>
+  </div>
+</template>
+
+<template id="b">
+  <div class="scene" data-a="0" data-b="2.8" style="background:var(--cr)">
+    <div class="el kick" data-d=".1" style="color:var(--or)">Kerala business owners</div>
+    <div class="el h" data-d=".3" style="font-size:150px;margin-top:40px">Things we<br>hear <span class="it" style="color:var(--or)">every<br>week.</span></div>
+  </div>
+  <div class="scene" data-a="2.8" data-b="6.6" style="background:var(--cr)">
+    <div class="el kick" data-d="0" style="opacity:.6">01</div>
+    <div class="el q h" data-d=".1" style="background:var(--pk);font-size:92px;margin-top:30px">“Word of mouth is enough.”</div>
+    <div class="el h" data-d="1.4" style="font-size:72px;margin-top:70px;line-height:1.1">It is. It just moved<br>to <span class="it" style="color:var(--or)">Google reviews.</span></div>
+  </div>
+  <div class="scene" data-a="6.6" data-b="10.4" style="background:var(--cr)">
+    <div class="el kick" data-d="0" style="opacity:.6">02</div>
+    <div class="el q h" data-d=".1" style="background:var(--mu);font-size:92px;margin-top:30px">“We'll start Instagram after the rush.”</div>
+    <div class="el h" data-d="1.4" style="font-size:72px;margin-top:70px;line-height:1.1">The rush is when<br>people are <span class="it" style="color:var(--or)">looking.</span></div>
+  </div>
+  <div class="scene" data-a="10.4" data-b="14.2" style="background:var(--cr)">
+    <div class="el kick" data-d="0" style="opacity:.6">03</div>
+    <div class="el q h" data-d=".1" style="background:var(--mi);font-size:92px;margin-top:30px">“We tried ads once. Didn't work.”</div>
+    <div class="el h" data-d="1.4" style="font-size:72px;margin-top:70px;line-height:1.1">Once isn't a test.<br><span class="it" style="color:var(--or)">Test, learn, then decide.</span></div>
+  </div>
+  <div class="scene" data-a="14.2" data-b="17.5" style="background:var(--na);color:var(--cr)">
+    <div class="el h" data-d=".1" style="font-size:130px">Said one<br>of these?<br><span class="it" style="color:var(--mu)">Be honest.</span></div>
+    <div class="el" data-d=".9" style="font-size:40px;font-weight:500;margin-top:56px">Comment 1, 2 or 3 below.</div>
+    <div class="el" data-d="1.3" style="margin-top:56px"><span class="pill" style="background:var(--mu);color:var(--ink)">@groundvork</span></div>
+  </div>
+</template>
+
+<script>
+const r=new URLSearchParams(location.search).get('r')||'a';
+const st=document.getElementById('stage');st.appendChild(document.getElementById(r).content.cloneNode(true));
+const scenes=[...st.querySelectorAll('.scene')];
+const logos=[['dark','logo.png'],['light','logo-light.png'],['cream','logo-cream.png']].map(([k,src])=>{const i=document.createElement('img');i.className='logo';i.src=src;i.dataset.k=k;st.appendChild(i);return i});
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+window.DURATION=Math.max(...scenes.map(s=>+s.dataset.b));
+window.render=function(t){
+  scenes.forEach((s,i)=>{const a=+s.dataset.a,b=+s.dataset.b;
+    const vis=t>=a&&t<b+ (i==scenes.length-1?1:0);
+    s.style.display=vis?'flex':'none'; if(!vis)return;
+    // scene fade-out of contents in last .3s (except final scene)
+    const out=(i<scenes.length-1)?ease((t-(b-.3))/.3):0;
+    s.querySelectorAll('.el').forEach(e=>{const d=+e.dataset.d;const k=ease((t-a-d)/.55);
+      const base=e.style.getPropertyValue('--o')||'';
+      e.style.opacity=(k*(1-out))*(e.dataset.op?+e.dataset.op:1);
+      e.style.transform=`translateY(${(1-k)*50 - out*30}px)`});
+    s.querySelectorAll('.type').forEach(e=>{const t0=a+ +e.dataset.t0,t1=a+ +e.dataset.t1;const n=Math.round(e.dataset.text.length*Math.max(0,Math.min(1,(t-t0)/(t1-t0))));e.textContent=e.dataset.text.slice(0,n)});
+    s.querySelectorAll('.caret').forEach(e=>{e.style.opacity=(Math.floor(t*2.5)%2)?1:0});
+  });
+  const cur=scenes.find(s=>s.style.display=='flex');
+  if(cur){const st_=cur.getAttribute('style');const k=/var\(--or\)/.test(st_.split(';')[0])?'cream':/var\(--(na|te)\)/.test(st_.split(';')[0])?'light':'dark';
+    logos.forEach(l=>l.style.display=l.dataset.k==k?'block':'none')}
+};
+// opacity on faded result card
+st.querySelectorAll('.res').forEach(e=>{if(e.style.opacity){e.dataset.op=e.style.opacity}});
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>{}))]).then(()=>{render(0);document.body.setAttribute('data-ready',1)});
+</script>
+</body></html>

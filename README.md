@@ -20,6 +20,18 @@ Public media host for @groundvork Instagram posts. Metricool pulls images and vi
   first line written for Instagram search ("Kerala business owners…"), end with a comment prompt.
   Never invent client stories or numbers.
 
+## House style v3 (from Dec 12, 2026 – current)
+Owner feedback replaced the hand-drawn look: colourful and eye-catching, clean, one clear message per
+poster, refined type, aligned 80px margins, logo on every post, no hand-drawn clutter, no generic
+"AI template" look. Approved reference: `2026-12/website-made-to-measure.png`.
+- Fraunces (variable, opsz 144) headlines with italic accent words; Plus Jakarta Sans body.
+- Header: logo left (`logo.png` on light, `logo-light.png` on navy/teal, `logo-cream.png` on orange),
+  spaced-caps kicker right. Footer: short serif line + pill CTA.
+- Template: `toolkit/posters-v3.html` → `python3 render3.py` (writes `out/pN.png` + `out/contact.png`).
+- Reels: `toolkit/reels-v3.html` (deterministic `render(t)` scenes) → `python3 reel3.py a out.mp4`
+  (silent H.264, 30 fps, -preset veryfast). Keep text between y=220 and y=1500 for the IG UI.
+- Media naming from Dec 12: `YYYY-MM/YYYY-MM-DD-<slug>.png|mp4`.
+
 ## Toolkit
 - `toolkit/posters.html` – template with 7 example posters (one per day); copy a block and change text.
 - `toolkit/render.py` – renders each `#pN` block to PNG with Playwright.

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Groundvork house style v3 (approved direction: 2026-12/website-made-to-measure.png)
+     Fraunces serif headlines with italic accents + Plus Jakarta Sans body. 80px margins.
+     Header: logo left, kicker right. One message per poster. Render: python3 render3.py -->
+<style>
+@font-face{font-family:Fr;font-style:normal;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2) format("woff2")}
+@font-face{font-family:Fr;font-style:italic;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2) format("woff2")}
+@font-face{font-family:PJ;font-weight:400;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-400-normal.woff2)}
+@font-face{font-family:PJ;font-weight:500;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:PJ;font-weight:600;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-600-normal.woff2)}
+@font-face{font-family:PJ;font-weight:700;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:PJ;font-weight:800;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-800-normal.woff2)}
+:root{--or:#E0532A;--mu:#F5B82E;--te:#13756F;--na:#1D2B53;--pk:#F7A8B8;--mi:#BFE3D0;--sk:#9CC9F2;--ink:#1A1714;--cr:#F3EEE6;--paper:#FBF7F0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#666;font-family:PJ;display:flex;flex-direction:column;gap:20px;padding:10px}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--ink);isolation:isolate;padding:80px;display:flex;flex-direction:column}
+.p:after{content:"";position:absolute;inset:0;background:url(grain.png);mix-blend-mode:multiply;opacity:.45;z-index:50;pointer-events:none}
+.p.dark:after{mix-blend-mode:soft-light;opacity:.6}
+.hd{display:flex;justify-content:space-between;align-items:center;height:44px}
+.hd img{height:40px}
+.kick{font-weight:600;font-size:21px;letter-spacing:.24em;text-transform:uppercase}
+.h{font-family:Fr;font-weight:560;font-variation-settings:"opsz" 144,"SOFT" 30;letter-spacing:-.025em;line-height:.98}
+.h i,.it{font-style:italic;font-weight:500;font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1}
+.lead{font-size:34px;line-height:1.38;font-weight:500}
+.ser{font-family:Fr;font-variation-settings:"opsz" 72}
+.pill{border-radius:99px;padding:22px 34px;font-weight:700;font-size:28px;white-space:nowrap}
+.ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.ft .q{font-family:Fr;font-size:40px;font-variation-settings:"opsz" 72;font-weight:500}
+.num{font-family:Fr;font-style:italic;font-variation-settings:"opsz" 72;font-weight:500}
+.card{background:var(--paper);border-radius:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 2px 0 rgba(0,0,0,.04)}
+.src{font-size:19px;letter-spacing:.02em;opacity:.75}
+</style></head><body>
+
+<!-- 1 SAT TEACH: Google listing before the Christmas rush (mint) -->
+<div class="p" id="p1" style="background:var(--mi)">
+  <div class="hd"><img src="logo.png"><div class="kick">Save for later</div></div>
+  <div class="h" style="font-size:104px;margin-top:60px">Before the<br>Christmas rush,<br><i style="color:var(--te)">fix your Google<br>listing.</i></div>
+  <div class="lead" style="margin-top:34px;width:860px">People search before they step out. Four quick fixes:</div>
+  <div class="card" style="margin-top:44px;padding:16px 44px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:44px">
+      <div style="padding:28px 0;border-bottom:2px solid #e6dfd3"><span class="num" style="font-size:40px;color:var(--or)">01</span><div style="font-size:31px;font-weight:700;margin-top:6px">Holiday hours</div><div style="font-size:24px;opacity:.7;margin-top:4px">Christmas &amp; New Year timings</div></div>
+      <div style="padding:28px 0;border-bottom:2px solid #e6dfd3"><span class="num" style="font-size:40px;color:var(--or)">02</span><div style="font-size:31px;font-weight:700;margin-top:6px">Fresh photos</div><div style="font-size:24px;opacity:.7;margin-top:4px">This season's products, not 2019's</div></div>
+      <div style="padding:28px 0"><span class="num" style="font-size:40px;color:var(--or)">03</span><div style="font-size:31px;font-weight:700;margin-top:6px">A number that answers</div><div style="font-size:24px;opacity:.7;margin-top:4px">Test your phone &amp; WhatsApp</div></div>
+      <div style="padding:28px 0"><span class="num" style="font-size:40px;color:var(--or)">04</span><div style="font-size:31px;font-weight:700;margin-top:6px">Reply to reviews</div><div style="font-size:24px;opacity:.7;margin-top:4px">Every one. Yes, the bad ones.</div></div>
+    </div>
+  </div>
+  <div class="ft"><div class="q">Takes one evening.</div><div class="pill" style="background:var(--ink);color:var(--cr)">@groundvork</div></div>
+</div>
+
+<!-- 2 SUN MYTH VS FACT: boost vs ads manager (navy) -->
+<div class="p dark" id="p2" style="background:var(--na);color:var(--cr)">
+  <div class="hd"><img src="logo-light.png"><div class="kick" style="color:var(--mu)">Myth vs fact</div></div>
+  <div style="margin-top:78px;font-size:26px;font-weight:700;letter-spacing:.2em;color:var(--pk)">MYTH</div>
+  <div class="h" style="font-size:100px;margin-top:18px">“Boosting a post<br>is the same as<br><i style="color:var(--mu)">running ads.”</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px">
+    <div style="min-height:380px;border:2px solid rgba(243,238,230,.25);border-radius:28px;padding:40px 38px">
+      <div style="font-size:24px;font-weight:600;letter-spacing:.16em;opacity:.7">BOOST BUTTON</div>
+      <div class="ser" style="font-size:54px;margin-top:20px;line-height:1.1">A shortcut.</div>
+      <div style="font-size:29px;line-height:1.5;margin-top:22px;opacity:.85">Pick an audience, a budget, a few days. Done.</div>
+    </div>
+    <div style="min-height:380px;background:var(--mu);color:var(--ink);border-radius:28px;padding:40px 38px">
+      <div style="font-size:24px;font-weight:700;letter-spacing:.16em;opacity:.75">ADS MANAGER</div>
+      <div class="ser" style="font-size:54px;margin-top:20px;line-height:1.1">The full toolkit.</div>
+      <div style="font-size:29px;line-height:1.5;margin-top:22px">Your goal, your placements, A/B tests and conversion tracking.</div>
+    </div>
+  </div>
+  <div class="ft" style="align-items:flex-end"><div><div style="font-size:26px;font-weight:700;letter-spacing:.2em;color:var(--mi)">FACT</div><div class="q" style="margin-top:12px;font-size:52px">Boost for reach. <span class="it" style="color:var(--mu)">Ads Manager for enquiries.</span></div></div></div>
+</div>
+
+<!-- 3 MON KERALA BUSINESS: 1 in 3 new MSMEs led by women (pink) -->
+<div class="p" id="p3" style="background:var(--pk)">
+  <div class="hd"><img src="logo.png"><div class="kick">Kerala business</div></div>
+  <div style="display:flex;align-items:flex-end;gap:40px;margin-top:70px">
+    <div class="h" style="font-size:300px;line-height:.8;color:var(--ink)">1<span class="it" style="font-size:150px;color:var(--or)"> in </span>3</div>
+  </div>
+  <div class="h" style="font-size:78px;margin-top:56px;line-height:1.04">new businesses in Kerala<br>is <i style="color:var(--or)">led by a woman.</i></div>
+  <div style="display:flex;gap:26px;margin-top:64px">
+    <div style="width:150px;height:150px;border-radius:50%;background:var(--or)"></div>
+    <div style="width:150px;height:150px;border-radius:50%;border:5px solid var(--ink);opacity:.35"></div>
+    <div style="width:150px;height:150px;border-radius:50%;border:5px solid var(--ink);opacity:.35"></div>
+  </div>
+  <div class="lead" style="margin-top:56px;width:880px">Many started from home, with a phone as the shopfront. That shopfront deserves to look as good as the work.</div>
+  <div class="ft" style="align-items:flex-end"><div class="src" style="width:620px;line-height:1.4">Source: Industries Minister P. Rajeev, on 3.5 lakh+ new MSMEs over 3.5 years (Metrovaartha, Sep 2025)</div><div class="pill" style="background:var(--ink);color:var(--cr)">@groundvork</div></div>
+</div>
+
+<!-- 4 TUE TEACH: Christmas offer in one line (orange) -->
+<div class="p dark" id="p4" style="background:var(--or);color:var(--cr)">
+  <div class="hd"><img src="logo-cream.png"><div class="kick">Offer formula</div></div>
+  <div class="h" style="font-size:112px;margin-top:76px">Write your<br>Christmas offer<br>in <i style="color:var(--ink)">one line.</i></div>
+  <div style="display:flex;align-items:center;gap:18px;margin-top:66px;font-size:31px;font-weight:700">
+    <div style="background:var(--cr);color:var(--ink);border-radius:99px;padding:20px 30px">What they get</div><span class="ser" style="font-size:52px">+</span>
+    <div style="background:var(--cr);color:var(--ink);border-radius:99px;padding:20px 30px">Who it's for</div><span class="ser" style="font-size:52px">+</span>
+    <div style="background:var(--ink);color:var(--cr);border-radius:99px;padding:20px 30px">By when</div>
+  </div>
+  <div class="card" style="margin-top:60px;padding:60px 56px;color:var(--ink);position:relative">
+    <div style="font-size:22px;font-weight:700;letter-spacing:.2em;color:var(--or)">EXAMPLE</div>
+    <div class="ser" style="font-size:64px;line-height:1.14;margin-top:22px;font-weight:500">Free gift wrap on every cake order <span class="it" style="color:var(--or)">till 24 December.</span></div>
+  </div>
+  <div style="margin-top:44px;font-size:30px;line-height:1.4;opacity:.92"><span style="font-weight:700;letter-spacing:.14em;font-size:22px">NOT THIS&nbsp;&nbsp;</span><s style="text-decoration-thickness:3px">“Special Christmas offers! Contact for details.”</s></div>
+  <div class="ft"><div class="q" style="font-size:38px">If it needs a paragraph, <span class="it">it's not an offer yet.</span></div></div>
+</div>
+
+<!-- 5 WED PROOF: who we work with (cream) -->
+<div class="p" id="p5" style="background:var(--cr)">
+  <div class="hd"><img src="logo.png"><div class="kick">Who we work with</div></div>
+  <div class="h" style="font-size:118px;margin-top:84px">From architects<br>to <i style="color:var(--or)">epoxy floors.</i></div>
+  <div class="lead" style="margin-top:36px;width:860px;color:#4a443d">Different industries, same need: look trustworthy online and turn enquiries into work.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px">
+    <div style="background:var(--na);color:var(--cr);border-radius:28px;padding:52px 44px;height:400px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-size:22px;font-weight:600;letter-spacing:.2em;opacity:.7">ARCHITECTURE</div>
+      <div class="ser" style="font-size:62px;line-height:1;font-weight:500">ADA<br><span class="it" style="color:var(--mu)">Architects</span></div>
+    </div>
+    <div style="background:var(--te);color:var(--cr);border-radius:28px;padding:52px 44px;height:400px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-size:22px;font-weight:600;letter-spacing:.2em;opacity:.7">EPOXY FLOORING</div>
+      <div class="ser" style="font-size:62px;line-height:1;font-weight:500">Vajra<br><span class="it" style="color:var(--mi)">Epoxy</span></div>
+    </div>
+  </div>
+  <div class="ft"><div class="q">Your business next?</div><div class="pill" style="background:var(--ink);color:var(--cr)">DM <span style="color:var(--mu)">“GROW”</span></div></div>
+</div>
+
+<!-- 6 THU OFFER: 6-month growth partnership (teal) -->
+<div class="p dark" id="p6" style="background:var(--te);color:var(--cr)">
+  <div class="hd"><img src="logo-cream.png"><div class="kick" style="color:var(--mi)">Growth partnership</div></div>
+  <div class="h" style="font-size:112px;margin-top:76px">One team.<br><i style="color:var(--mu)">Six months.</i><br>Built brick by brick.</div>
+  <div class="lead" style="margin-top:34px;width:860px;opacity:.92">Brand, Meta ads, lead follow-up, website and video, planned together instead of patched together.</div>
+  <div style="display:flex;align-items:flex-end;gap:22px;margin-top:56px;height:300px" id="bricks"></div>
+  <div class="ft"><div class="q">Now booking January.</div><div class="pill" style="background:var(--mu);color:var(--ink)">DM “GROW”</div></div>
+</div>
+
+<!-- 7 FRI COMMUNITY QUESTION: Instagram or Google (sky) -->
+<div class="p" id="p7" style="background:var(--sk)">
+  <div class="hd"><img src="logo.png"><div class="kick">Quick question</div></div>
+  <div class="h" style="font-size:118px;margin-top:84px">Where do your<br>customers <i style="color:var(--na)">find<br>you first?</i></div>
+  <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;margin-top:80px">
+    <div class="card" style="padding:96px 30px;text-align:center"><div class="ser" style="font-size:66px;font-weight:500">Instagram</div><div style="font-size:26px;margin-top:12px;opacity:.65">they scroll, then DM</div></div>
+    <div class="it ser" style="font-size:64px;color:var(--na)">or</div>
+    <div class="card" style="padding:96px 30px;text-align:center"><div class="ser" style="font-size:66px;font-weight:500">Google</div><div style="font-size:26px;margin-top:12px;opacity:.65">they search, then call</div></div>
+  </div>
+  <div class="ft"><div class="q">Comment <span class="it" style="color:var(--na)">“Insta”</span> or <span class="it" style="color:var(--na)">“Google”</span></div><div class="pill" style="background:var(--ink);color:var(--cr)">@groundvork</div></div>
+</div>
+
+<script>
+// brick growth chart for p6 (echoes the logo's bricks)
+const m=["Jan","Feb","Mar","Apr","May","Jun"], b=document.getElementById('bricks');
+m.forEach((mo,i)=>{const col=document.createElement('div');col.style.cssText='flex:1;display:flex;flex-direction:column-reverse;gap:8px;align-items:stretch';
+ const lab=document.createElement('div');lab.textContent=mo;lab.style.cssText='font-size:22px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-align:center;margin-top:8px;opacity:.85';col.appendChild(lab);
+ for(let k=0;k<=i;k++){const br=document.createElement('div');br.style.cssText=`height:34px;border-radius:6px;background:${k==i?'#F5B82E':'#E0532A'};box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)`;col.appendChild(br)}
+ b.appendChild(col)});
+document.fonts.ready.then(()=>document.body.setAttribute('data-ready',1));
+</script>
+</body></html>
