@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Groundvork house style v3 (approved direction: 2026-12/website-made-to-measure.png)
+     Fraunces serif headlines with italic accents + Plus Jakarta Sans body. 80px margins.
+     Header: logo left, kicker right. One message per poster. Render: python3 render3.py -->
+<style>
+@font-face{font-family:Fr;font-style:normal;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2) format("woff2")}
+@font-face{font-family:Fr;font-style:italic;font-weight:100 900;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2) format("woff2")}
+@font-face{font-family:PJ;font-weight:400;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-400-normal.woff2)}
+@font-face{font-family:PJ;font-weight:500;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-500-normal.woff2)}
+@font-face{font-family:PJ;font-weight:600;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-600-normal.woff2)}
+@font-face{font-family:PJ;font-weight:700;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-700-normal.woff2)}
+@font-face{font-family:PJ;font-weight:800;src:url(node_modules/@fontsource/plus-jakarta-sans/files/plus-jakarta-sans-latin-800-normal.woff2)}
+:root{--or:#E0532A;--mu:#F5B82E;--te:#13756F;--na:#1D2B53;--pk:#F7A8B8;--mi:#BFE3D0;--sk:#9CC9F2;--ink:#1A1714;--cr:#F3EEE6;--paper:#FBF7F0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#666;font-family:PJ;display:flex;flex-direction:column;gap:20px;padding:10px}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--ink);isolation:isolate;padding:80px;display:flex;flex-direction:column}
+.p:after{content:"";position:absolute;inset:0;background:url(grain.png);mix-blend-mode:multiply;opacity:.45;z-index:50;pointer-events:none}
+.p.dark:after{mix-blend-mode:soft-light;opacity:.6}
+.hd{display:flex;justify-content:space-between;align-items:center;height:44px}
+.hd img{height:40px}
+.kick{font-weight:600;font-size:21px;letter-spacing:.24em;text-transform:uppercase}
+.h{font-family:Fr;font-weight:560;font-variation-settings:"opsz" 144,"SOFT" 30;letter-spacing:-.025em;line-height:.98}
+.h i,.it{font-style:italic;font-weight:500;font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1}
+.lead{font-size:34px;line-height:1.38;font-weight:500}
+.ser{font-family:Fr;font-variation-settings:"opsz" 72}
+.pill{border-radius:99px;padding:22px 34px;font-weight:700;font-size:28px;white-space:nowrap}
+.ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.ft .q{font-family:Fr;font-size:40px;font-variation-settings:"opsz" 72;font-weight:500}
+.num{font-family:Fr;font-style:italic;font-variation-settings:"opsz" 72;font-weight:500}
+.card{background:var(--paper);border-radius:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 2px 0 rgba(0,0,0,.04)}
+.src{font-size:19px;letter-spacing:.02em;opacity:.75}
+</style></head><body>
+<style>
+.bub{border-radius:30px;padding:26px 32px;font-size:29px;line-height:1.4;max-width:720px}
+.tag{display:inline-block;border-radius:99px;padding:14px 24px;font-size:24px;font-weight:700;letter-spacing:.06em}
+.brick{border-radius:8px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.16)}
+</style>
+
+<!-- 1 SAT 19 TEACH: WhatsApp away message (mustard) -->
+<div class="p" id="p1" style="background:var(--mu)">
+  <div class="hd"><img src="logo.png"><div class="kick">Before you shut</div></div>
+  <div class="h" style="font-size:110px;margin-top:64px">Closed for<br>Christmas?<br><i style="color:var(--or)">Let WhatsApp<br>answer.</i></div>
+  <div class="card" style="margin-top:54px;padding:40px 40px 44px;background:#EFE7DA">
+    <div style="font-size:21px;font-weight:700;letter-spacing:.2em;opacity:.55">WHATSAPP BUSINESS · AWAY MESSAGE</div>
+    <div class="bub" style="background:#fff;margin-top:24px;width:fit-content">Hi, are you open tomorrow?</div>
+    <div class="bub" style="background:#D6F2C8;margin:18px 0 0 auto">Merry Christmas! We're closed on 25 Dec and back on 26 Dec at 10 AM. Leave your order here and we'll confirm it first thing.</div>
+  </div>
+  <div style="margin-top:34px;font-size:27px;font-weight:600">Settings <span class="ser it" style="color:var(--or)">→</span> Business tools <span class="ser it" style="color:var(--or)">→</span> Away message <span class="ser it" style="color:var(--or)">→</span> Custom schedule</div>
+  <div class="ft"><div class="q">Two minutes. <span class="it">Nobody left on “seen”.</span></div></div>
+</div>
+
+<!-- 2 SUN MYTH VS FACT: logo is the brand (charcoal) -->
+<div class="p dark" id="p2" style="background:var(--ink);color:var(--cr)">
+  <div class="hd"><img src="logo-light.png"><div class="kick" style="color:var(--mu)">Myth vs fact</div></div>
+  <div style="margin-top:78px;font-size:26px;font-weight:700;letter-spacing:.2em;color:var(--pk)">MYTH</div>
+  <div class="h" style="font-size:118px;margin-top:18px">“Our logo<br><i style="color:var(--mu)">is our brand.”</i></div>
+  <div style="margin-top:84px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px">
+    <div style="grid-row:span 2;background:var(--mu);color:var(--ink);border-radius:28px;padding:36px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-size:22px;font-weight:700;letter-spacing:.16em;opacity:.7">YOUR LOGO</div>
+      <div class="ser" style="font-size:46px;line-height:1.08">Just the<br><span class="it">signature.</span></div>
+    </div>
+    <div style="border:2px solid rgba(243,238,230,.25);border-radius:24px;padding:30px;font-size:30px;font-weight:600;height:205px;display:flex;align-items:flex-end">How fast you reply</div>
+    <div style="border:2px solid rgba(243,238,230,.25);border-radius:24px;padding:30px;font-size:30px;font-weight:600;height:205px;display:flex;align-items:flex-end">Your Google reviews</div>
+    <div style="border:2px solid rgba(243,238,230,.25);border-radius:24px;padding:30px;font-size:30px;font-weight:600;height:205px;display:flex;align-items:flex-end">Packaging &amp; bills</div>
+    <div style="border:2px solid rgba(243,238,230,.25);border-radius:24px;padding:30px;font-size:30px;font-weight:600;height:205px;display:flex;align-items:flex-end">How it feels to buy</div>
+  </div>
+  <div class="ft" style="align-items:flex-end"><div><div style="font-size:26px;font-weight:700;letter-spacing:.2em;color:var(--mi)">FACT</div><div class="q" style="margin-top:12px;font-size:50px;line-height:1.15">Your brand is <span class="it" style="color:var(--mu)">everything people remember</span> about you.</div></div></div>
+</div>
+
+<!-- 3 MON KERALA BUSINESS: startups 86 -> 9,281 (teal) -->
+<div class="p dark" id="p3" style="background:var(--te);color:var(--cr)">
+  <div class="hd"><img src="logo-light.png"><div class="kick" style="color:var(--mi)">Kerala business</div></div>
+  <div style="display:flex;align-items:flex-end;gap:56px;margin-top:60px;height:360px">
+    <div><div class="h" style="font-size:96px;opacity:.75">86</div><div style="font-size:24px;font-weight:700;letter-spacing:.18em;margin-top:14px;opacity:.75">2014</div></div>
+    <div class="ser it" style="font-size:90px;color:var(--mu);padding-bottom:40px">→</div>
+    <div><div class="h" style="font-size:240px;line-height:.85;color:var(--mu)">9,281</div><div style="font-size:24px;font-weight:700;letter-spacing:.18em;margin-top:22px">NOW</div></div>
+  </div>
+  <div class="h" style="font-size:80px;margin-top:80px;line-height:1.06">DPIIT-recognised startups<br>in Kerala. <i style="color:var(--mi)">More founders<br>than ever.</i></div>
+  <div class="lead" style="margin-top:44px;width:880px;opacity:.92">Starting up is no longer the rare part here. Getting noticed is.</div>
+  <div class="ft" style="align-items:flex-end"><div class="src" style="width:600px;line-height:1.4">Source: YourStory, December 2026, on startup growth in Keralam</div><div class="pill" style="background:var(--mu);color:var(--ink)">@groundvork</div></div>
+</div>
+
+<!-- 4 TUE TEACH: pin 3 posts (pink) -->
+<div class="p" id="p4" style="background:var(--pk)">
+  <div class="hd"><img src="logo.png"><div class="kick">Instagram tip</div></div>
+  <div class="h" style="font-size:112px;margin-top:76px">Pin these<br><i style="color:var(--or)">three posts</i><br>to your profile.</div>
+  <div class="lead" style="margin-top:34px;width:860px">New visitors decide in seconds. Let your top row do the selling.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:56px">
+    <div class="card" style="height:390px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;background:var(--paper)"><div style="display:flex;justify-content:space-between"><span class="num" style="font-size:44px;color:var(--or)">01</span><span style="font-size:30px">📌</span></div><div><div style="font-size:31px;font-weight:700;line-height:1.2">What you sell</div><div style="font-size:23px;opacity:.65;margin-top:8px;line-height:1.35">Your best product, clearly shown</div></div></div>
+    <div class="card" style="height:390px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;background:var(--ink);color:var(--cr)"><div style="display:flex;justify-content:space-between"><span class="num" style="font-size:44px;color:var(--mu)">02</span><span style="font-size:30px">📌</span></div><div><div style="font-size:31px;font-weight:700;line-height:1.2">Proof</div><div style="font-size:23px;opacity:.7;margin-top:8px;line-height:1.35">A real review or a finished job</div></div></div>
+    <div class="card" style="height:390px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;background:var(--mu)"><div style="display:flex;justify-content:space-between"><span class="num" style="font-size:44px;color:var(--ink)">03</span><span style="font-size:30px">📌</span></div><div><div style="font-size:31px;font-weight:700;line-height:1.2">How to order</div><div style="font-size:23px;opacity:.7;margin-top:8px;line-height:1.35">Prices, area, WhatsApp number</div></div></div>
+  </div>
+  <div class="ft"><div class="q">Takes five minutes.</div><div class="pill" style="background:var(--ink);color:var(--cr)">@groundvork</div></div>
+</div>
+
+<!-- 5 WED PROOF: 86% message a business weekly (cream) -->
+<div class="p" id="p5" style="background:var(--cr)">
+  <div class="hd"><img src="logo.png"><div class="kick">Why follow-up matters</div></div>
+  <div class="h" style="font-size:300px;line-height:.85;margin-top:80px;color:var(--te)">86<span class="it" style="font-size:190px">%</span></div>
+  <div class="h" style="font-size:76px;margin-top:40px;line-height:1.06">of Indian adults message<br>a business <i style="color:var(--or)">at least once<br>a week.</i></div>
+  <div style="display:flex;flex-direction:column;gap:14px;margin-top:56px">
+    <div class="bub" style="background:var(--na);color:var(--cr);width:fit-content">Price for 2 kg cake?</div>
+    <div class="bub" style="background:var(--na);color:var(--cr);width:fit-content">Delivery to Kakkanad possible?</div>
+    <div class="bub" style="background:var(--paper);box-shadow:0 10px 30px -12px rgba(0,0,0,.25);width:fit-content;margin-left:auto">Seen <span style="opacity:.5">· 1 day ago</span></div>
+  </div>
+  <div class="ft" style="align-items:flex-end"><div class="src" style="width:560px;line-height:1.4">Source: Kantar study commissioned by Meta, reported by Business Standard, Oct 2022</div><div class="q" style="font-size:38px;text-align:right">Reply fast. <span class="it" style="color:var(--or)">Win more.</span></div></div>
+</div>
+
+<!-- 6 THU OFFER: free 2027 plan call (orange) -->
+<div class="p dark" id="p6" style="background:var(--or);color:var(--cr)">
+  <div class="hd"><img src="logo-cream.png"><div class="kick">Free in January</div></div>
+  <div class="h" style="font-size:118px;margin-top:76px">Start 2027<br><i style="color:var(--ink)">with a plan,</i><br>not a guess.</div>
+  <div class="card" style="margin-top:64px;padding:52px 52px;color:var(--ink)">
+    <div style="font-size:22px;font-weight:700;letter-spacing:.2em;color:var(--or)">A FREE 30-MINUTE CALL</div>
+    <div class="ser" style="font-size:54px;line-height:1.14;margin-top:20px;font-weight:500">We look at your Instagram, Google listing and ads, <span class="it" style="color:var(--or)">and tell you the 3 things to fix first.</span></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:40px">
+    <div style="border:2px solid rgba(243,238,230,.45);border-radius:24px;padding:26px 28px"><span class="num" style="font-size:38px;color:var(--ink)">01</span><div style="font-size:27px;font-weight:700;margin-top:6px">DM “PLAN”</div></div>
+    <div style="border:2px solid rgba(243,238,230,.45);border-radius:24px;padding:26px 28px"><span class="num" style="font-size:38px;color:var(--ink)">02</span><div style="font-size:27px;font-weight:700;margin-top:6px">Pick a time</div></div>
+    <div style="border:2px solid rgba(243,238,230,.45);border-radius:24px;padding:26px 28px"><span class="num" style="font-size:38px;color:var(--ink)">03</span><div style="font-size:27px;font-weight:700;margin-top:6px">Get your 3 fixes</div></div>
+  </div>
+  <div class="ft"><div class="q">No pitch. <span class="it">Just a plan.</span></div><div class="pill" style="background:var(--ink);color:var(--cr)">DM <span style="color:var(--mu)">“PLAN”</span></div></div>
+</div>
+
+<!-- 7 FRI 25 COMMUNITY: tag a Kerala business (navy, Christmas) -->
+<div class="p dark" id="p7" style="background:var(--na);color:var(--cr)">
+  <div class="hd"><img src="logo-light.png"><div class="kick" style="color:var(--mu)">Merry Christmas</div></div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-top:76px">
+    <div class="h" style="font-size:116px">Which Kerala<br>business made<br><i style="color:var(--mu)">your 2026<br>better?</i></div>
+    
+  </div>
+  <div class="lead" style="margin-top:56px;width:560px;opacity:.92">The bakery that never missed an order. The tailor who saved your wedding outfit. The café that knows your usual.</div>
+  <div style="margin-top:50px;display:flex;gap:14px;flex-wrap:wrap">
+    <span class="tag" style="background:var(--mu);color:var(--ink)">@ the bakery</span>
+    <span class="tag" style="background:var(--pk);color:var(--ink)">@ the tailor</span>
+    <span class="tag" style="background:var(--mi);color:var(--ink)">@ the café</span>
+    <span class="tag" style="border:2px solid rgba(243,238,230,.4)">@ yours?</span>
+  </div>
+  <div id="tree" style="position:absolute;right:80px;top:470px;display:flex;flex-direction:column;align-items:center;gap:8px"></div>
+  <div class="ft"><div class="q">Tag them below. <span class="it" style="color:var(--mu)">Spread the love.</span></div></div>
+</div>
+
+<script>
+// brick Christmas tree (echoes the logo's bricks)
+const t=document.getElementById('tree');
+const star=document.createElement('div');star.textContent='★';star.style.cssText='font-size:76px;color:#F5B82E;line-height:1;margin-bottom:4px';t.appendChild(star);
+[1,2,3,4,5].forEach((n,r)=>{const row=document.createElement('div');row.style.cssText='display:flex;gap:8px';
+ for(let k=0;k<n;k++){const b=document.createElement('div');b.className='brick';b.style.cssText+=`width:60px;height:38px;background:${(r+k)%3==0?'#F5B82E':'#E0532A'}`;row.appendChild(b)}t.appendChild(row)});
+const tr=document.createElement('div');tr.className='brick';tr.style.cssText+='width:44px;height:38px;background:#BFE3D0';t.appendChild(tr);
+document.fonts.ready.then(()=>document.body.setAttribute('data-ready',1));
+</script>
+</body></html>
